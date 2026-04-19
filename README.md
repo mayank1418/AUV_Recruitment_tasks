@@ -1,6 +1,6 @@
 # AUV Club Recruitment Tasks - Mayank
 
-Hey! I'm Mayank. This repository contains my submissions for the AUV club software recruitment. 
+Hey! I'm Mayank. This repository contains my submissions for the AUV club software subsystem recruitment. 
 
 ### Task 1: The Chat System (Python)
 I built a simple Publisher and Subscriber in Python. This helped me understand the absolute basics of how ROS 2 nodes talk to each other using standard string messages.
